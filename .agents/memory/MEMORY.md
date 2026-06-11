@@ -1,0 +1,1 @@
+- [PostgreSQL reserved word user](pg-reserved-user.md) — "user" is reserved in PG raw SQL; always quote as `"user"` or use Drizzle alias.
